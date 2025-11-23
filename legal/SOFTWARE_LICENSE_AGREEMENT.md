@@ -202,22 +202,35 @@ To use MCM App, you must have:
 
 ## 7. SYNCROMSP AFFILIATE BONUS
 
-### 7.1 $500 Gift Card Offer
-If you sign up for SyncroMSP using Licensor's affiliate link, you will receive a **$500 Amazon gift card** after **6 consecutive months of payments** to Syncro.
+### 7.1 $500 Gift Card Offer (Both Parties!)
+If you sign up for SyncroMSP using Licensor's referral link, **BOTH you AND Licensor** will each receive a **$500 USD gift card** after **6 consecutive months of payments** to Syncro.
+
+**This is Syncro's official referral program** - Syncro pays the gift cards (not Licensor).
+
+**Referral Link:** https://refer.syncromsp.com/l/1LAUR45/
 
 ### 7.2 Eligibility
-- Must be a **new SyncroMSP customer** (not existing customer)
-- Must sign up using Licensor's affiliate link (provided during onboarding)
-- Must maintain active Syncro subscription for 6 consecutive months
-- Must provide proof of 6 months of payments (screenshot or invoice)
+- Must be a **first-time Syncro partner** (never previously a Syncro customer)
+- Must sign up using the referral link: https://refer.syncromsp.com/l/1LAUR45/
+- Must create a valid Syncro account and pay for 6 consecutive months
+- Referral cannot be retroactively applied (must use link before signup)
 
-### 7.3 Gift Card Delivery
-- Submit claim after 6th payment to Syncro
-- Gift card code sent via email within 14 days of verified claim
-- One gift card per business (cannot claim multiple times)
+### 7.3 Gift Card Details
+- **Amount:** $500 USD per person (you get $500, Licensor gets $500)
+- **Vendors:** Choose from a wide variety of gift card vendors (provided by Syncro)
+- **International:** Gift cards work internationally, always in US dollars
+- **Claim Process:** Syncro will automatically process rewards after 6 months of payments
 
-### 7.4 No Obligation
-This bonus is optional. You may use your own SyncroMSP account or sign up directly with Syncro. Using the affiliate link is not required to use MCM App, but is recommended to receive the $500 bonus.
+### 7.4 Important Terms (Syncro's Official Policy)
+- Referral program valid only for first-time Syncro partners (not existing customers)
+- Cannot refer yourself if you're already a RepairShopr customer
+- If you click multiple referral links, most recent click wins
+- No limit to referrals, but you can only claim the $500 reward once per business
+- Referral payouts don't expire
+- Each payout can only be claimed by a single person
+
+### 7.5 No Obligation
+This bonus is optional and provided by Syncro, not Licensor. You may sign up for Syncro directly without using the referral link. Using the link is not required to use MCM App, but is **highly recommended** to receive the $500 bonus (covers ~3.5 months of Syncro costs!).
 
 ---
 
@@ -505,33 +518,34 @@ Use this checklist to ensure you qualify for the 50% Money-Back Guarantee:
 
 ---
 
-## APPENDIX B: SyncroMSP Affiliate Bonus Instructions
+## APPENDIX B: SyncroMSP Referral Bonus Instructions
 
-### How to Claim Your $500 Gift Card
+### How to Get Your $500 Gift Card (You + Laura Each Get $500!)
 
-**Step 1: Sign Up Using Affiliate Link**
-- Use the affiliate link provided during onboarding (Week 1 call)
-- Must be a NEW SyncroMSP customer (not existing)
-- Complete Syncro account setup
+**Step 1: Sign Up Using Referral Link**
+- **IMPORTANT:** Use this link BEFORE creating your Syncro account:
+- **https://refer.syncromsp.com/l/1LAUR45/**
+- Must be a first-time Syncro partner (never had Syncro before)
+- Complete Syncro account setup (choose 1-2 technician licenses based on your shop size)
 
 **Step 2: Make 6 Consecutive Payments**
 - Maintain active subscription for 6 months
 - Do not cancel or pause subscription
 - Payments must be consecutive (no gaps)
+- Standard pricing: $139/month per technician
 
-**Step 3: Submit Claim**
-- After 6th payment, email Licensor with proof:
-  - Screenshot of Syncro billing history showing 6 payments
-  - Invoice or receipt from Syncro
-  - Your business name and email
-- Subject line: "SyncroMSP $500 Gift Card Claim - [Your Shop Name]"
+**Step 3: Claim Your Reward**
+- After 6th payment, Syncro will automatically notify you about your reward
+- You can choose from a variety of gift card vendors (Amazon, Visa, etc.)
+- **Both you AND Laura each receive $500** (Syncro pays both!)
 
 **Step 4: Receive Gift Card**
-- Claim verified within 7 business days
-- $500 Amazon gift card code sent via email
-- One gift card per business (cannot claim multiple times)
+- Follow Syncro's instructions to claim your $500 gift card
+- Choose your preferred vendor from Syncro's options
+- Gift card delivered electronically (usually within days)
+- This is Syncro's program - contact Syncro support if you have issues claiming
 
-**Questions?** Email [support email]
+**Questions?** Email Laura or ask in the Discord/Facebook group!
 
 ---
 
