@@ -349,22 +349,38 @@ You may stop using the Software at any time (no penalty), but license fee is non
 
 ## 13. MULTIPLE LOCATIONS
 
-### 13.1 One License = One Location
-This license is valid for **one physical business location only.**
+### 13.1 Use at Multiple Locations (Same Business)
+You **MAY** use MCM App at multiple locations if they are part of the **same business entity** and share the same POS system account (MyRepairApp or RepairDesk).
 
-### 13.2 Additional Locations
-If you operate multiple locations, you must purchase a separate license for each location:
-- Location 1: $1,499 (or $2,500)
-- Location 2: $1,499 (or $2,500)
-- Etc.
+**Example - Single License OK:**
+- You own 3 repair shop locations
+- All 3 locations use the same MyRepairApp account
+- All 3 locations use the same Syncro account
+- You can deploy MCM App at all 3 locations with one license
 
-**Multi-location discount available:** Contact Licensor for pricing if you operate 3+ locations.
+### 13.2 Separate License Required (Different POS Accounts)
+You **MUST** purchase a separate license if you have **separate POS system accounts** (different MyRepairApp or RepairDesk accounts).
 
-### 13.3 No Sharing Between Locations
+**Example - Separate Licenses Required:**
+- Location 1 has its own MyRepairApp account
+- Location 2 has a different MyRepairApp account
+- These are treated as separate businesses
+- Each location needs its own license: $1,499 (or $2,500) each
+
+**Multi-location discount available:** Contact Licensor for pricing if you need 3+ licenses for separate POS accounts.
+
+### 13.3 Franchises & Separate Business Entities
 You may not:
-- Share one MCM App instance across multiple locations
-- Provide access to franchisees or other business entities
-- Use one license for a multi-location chain
+- Provide MCM App to franchisees (they must purchase their own license)
+- Share your license with separate business entities (even if related)
+- Resell or sublicense MCM App to other repair shops
+
+### 13.4 Why This Policy?
+The key distinction is **POS system integration**:
+- If all locations share one POS account → MCM can pull data from all locations → One license
+- If locations have separate POS accounts → Need separate MCM instances → Separate licenses
+
+This is based on technical architecture, not enforcement. We trust you to license appropriately.
 
 ---
 
